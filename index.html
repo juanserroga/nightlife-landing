@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIBE - Encuentra el mejor ambiente ahora</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #a855f7, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, rgba(168, 85, 247, 0.1) 0%, rgba(236, 72, 153, 0.1) 100%);
+        }
+        .glow {
+            box-shadow: 0 0 30px rgba(168, 85, 247, 0.3);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-black via-gray-900 to-black text-white">
+
+    <!-- Navigation -->
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12 flex justify-between items-center">
+        <div class="text-xl sm:text-2xl font-bold">
+            <span class="gradient-text">VIBE</span>
+        </div>
+        <div class="text-xs sm:text-sm text-gray-400">Early Access</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div class="fade-in">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6 sm:mb-8">
+                    Encuentra el mejor
+                    <span class="gradient-text"> ambiente</span>
+                    ahora
+                </h1>
+                
+                <p class="text-base sm:text-lg text-gray-300 mb-8 sm:mb-12 leading-relaxed">
+                    Descubre en tiempo real dónde está el mejor ambiente sin sorpresas. Fotos, videos y comentarios de gente que ya está adentro.
+                </p>
+
+                <!-- CTA Form -->
+                <form id="emailForm" class="mb-10">
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <input
+                            type="email"
+                            id="emailInput"
+                            placeholder="tu@email.com"
+                            required
+                            class="flex-1 px-5 py-3 sm:py-4 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:border-purple-500 text-white placeholder-gray-500 text-sm sm:text-base"
+                        />
+                        <button
+                            type="submit"
+                            class="px-6 sm:px-8 py-3 sm:py-4 bg-gradient-to-r from-purple-600 to-pink-600 rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all text-sm sm:text-base whitespace-nowrap"
+                        >
+                            Acceso Temprano →
+                        </button>
+                    </div>
+                    <div id="successMsg" class="hidden mt-3 text-green-400 text-sm font-medium">
+                        ✓ Email registrado correctamente
+                    </div>
+                </form>
+
+                <p class="text-xs sm:text-sm text-gray-500">
+                    🚀 Validación en Medellín • Lanzamiento próximas semanas
+                </p>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="hidden lg:block">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-purple-600/30 to-pink-600/30 rounded-2xl blur-3xl"></div>
+                    <img
+                        src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&h=600&fit=crop"
+                        alt="Nightclub"
+                        class="relative rounded-2xl object-cover w-full h-full aspect-square shadow-2xl"
+                    />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Problems Section -->
+    <div class="bg-gray-800/30 border-t border-gray-700/50 py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-12 sm:mb-16 text-center">El problema real</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
+                <div class="bg-gray-900/50 border border-gray-700 rounded-xl p-6 sm:p-8 hover:border-purple-500/50 transition">
+                    <div class="text-3xl sm:text-4xl mb-4">❌</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-3">Miedo a lo desconocido</h3>
+                    <p class="text-gray-400 text-sm sm:text-base">Llegar a una discoteca y que sea un desastre. Sin gente, mala música, o peor ambiente.</p>
+                </div>
+                
+                <div class="bg-gray-900/50 border border-gray-700 rounded-xl p-6 sm:p-8 hover:border-purple-500/50 transition">
+                    <div class="text-3xl sm:text-4xl mb-4">⏰</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-3">Información desactualizada</h3>
+                    <p class="text-gray-400 text-sm sm:text-base">Google Maps y comentarios viejos. ¿Cómo está AHORA? ¿En este momento?</p>
+                </div>
+                
+                <div class="bg-gray-900/50 border border-gray-700 rounded-xl p-6 sm:p-8 hover:border-purple-500/50 transition">
+                    <div class="text-3xl sm:text-4xl mb-4">🤷</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-3">Falta de prueba social</h3>
+                    <p class="text-gray-400 text-sm sm:text-base">No hay forma de saber si la gente que importa está ahí o en otro lado.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Solution Section -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-12 sm:mb-16 text-center">Nuestra solución</h2>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
+            <div class="border border-gray-700 rounded-xl overflow-hidden hover:border-purple-500 transition">
+                <div class="relative h-48 sm:h-56 overflow-hidden bg-gray-800">
+                    <img
+                        src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=500&h=300&fit=crop"
+                        alt="Real-time"
+                        class="w-full h-full object-cover"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="text-2xl">📹</span>
+                        <h3 class="text-lg sm:text-xl font-semibold">Tiempo Real</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm sm:text-base">Fotos y videos de ahora mismo. Ve el ambiente antes de llegar.</p>
+                </div>
+            </div>
+
+            <div class="border border-gray-700 rounded-xl overflow-hidden hover:border-purple-500 transition">
+                <div class="relative h-48 sm:h-56 overflow-hidden bg-gray-800">
+                    <img
+                        src="https://images.unsplash.com/photo-1519671482677-504be0ffb79c?w=500&h=300&fit=crop"
+                        alt="Community"
+                        class="w-full h-full object-cover"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="text-2xl">👥</span>
+                        <h3 class="text-lg sm:text-xl font-semibold">Comunidad Real</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm sm:text-base">Comentarios y ratings de gente que ya está ahí. Decisiones informadas.</p>
+                </div>
+            </div>
+
+            <div class="border border-gray-700 rounded-xl overflow-hidden hover:border-purple-500 transition">
+                <div class="relative h-48 sm:h-56 overflow-hidden bg-gray-800">
+                    <img
+                        src="https://images.unsplash.com/photo-1489749798305-4fea3ba63d60?w=500&h=300&fit=crop"
+                        alt="Map"
+                        class="w-full h-full object-cover"
+                    />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="text-2xl">🗺️</span>
+                        <h3 class="text-lg sm:text-xl font-semibold">Mapa Inteligente</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm sm:text-base">Ve todas las opciones en un mapa. Ocupación, género musical, precio.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- How it works -->
+    <div class="bg-gray-800/30 border-t border-gray-700/50 py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-12 sm:mb-16 text-center">Cómo funciona</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div class="space-y-6 sm:space-y-8">
+                    <div class="flex gap-4 sm:gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-10 w-10 rounded-lg bg-purple-600 text-white font-bold text-lg">
+                                1
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg sm:text-xl font-semibold mb-2">Abre la app</h3>
+                            <p class="text-gray-400 text-sm sm:text-base">Ve el mapa en tiempo real con todas las discotecas cerca.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 sm:gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-10 w-10 rounded-lg bg-pink-600 text-white font-bold text-lg">
+                                2
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg sm:text-xl font-semibold mb-2">Explora el ambiente</h3>
+                            <p class="text-gray-400 text-sm sm:text-base">Fotos, videos, comentarios y ocupación en tiempo real.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 sm:gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-10 w-10 rounded-lg bg-purple-600 text-white font-bold text-lg">
+                                3
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg sm:text-xl font-semibold mb-2">Compra entrada verificada</h3>
+                            <p class="text-gray-400 text-sm sm:text-base">Acceso directo sin colas. Descuentos para primeros usuarios.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-purple-600/20 to-pink-600/20 rounded-3xl blur-3xl"></div>
+                    <div class="relative bg-gray-900 border-8 border-gray-800 rounded-3xl overflow-hidden shadow-2xl">
+                        <img
+                            src="https://images.unsplash.com/photo-1611339555312-e607c04352fa?w=400&h=500&fit=crop"
+                            alt="App preview"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Final CTA -->
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="gradient-bg border border-purple-500/30 rounded-2xl p-8 sm:p-12 text-center">
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold mb-6 sm:mb-8">
+                Sé de los primeros en Medellín
+            </h2>
+            <p class="text-gray-300 mb-8 sm:mb-12 text-base sm:text-lg">
+                Entra a la lista VIP. Acceso anticipado + descuentos en primeras entradas.
+            </p>
+            
+            <form id="ctaForm" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto mb-4">
+                <input
+                    type="email"
+                    id="ctaEmail"
+                    placeholder="tu@email.com"
+                    required
+                    class="flex-1 px-5 py-3 sm:py-4 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:border-purple-500 text-white placeholder-gray-500 text-sm sm:text-base"
+                />
+                <button
+                    type="submit"
+                    class="px-6 sm:px-8 py-3 sm:py-4 bg-gradient-to-r from-purple-600 to-pink-600 rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all text-sm sm:text-base whitespace-nowrap"
+                >
+                    Registrarse
+                </button>
+            </form>
+            <div id="ctaSuccessMsg" class="hidden text-green-400 font-medium">
+                ✓ ¡Gracias! Ya estás en la lista.
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-700/50 py-8 sm:py-12 mt-12 sm:mt-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-12 mb-8 sm:mb-12">
+                <div>
+                    <div class="text-lg sm:text-xl font-bold mb-4">
+                        <span class="gradient-text">VIBE</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">El mejor ambiente, cuando lo necesitas.</p>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4 text-sm sm:text-base">Producto</h3>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Cómo funciona</a></li>
+                        <li><a href="#" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold mb-4 text-sm sm:text-base">Legal</h3>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Privacidad</a></li>
+                        <li><a href="#" class="hover:text-white transition">Términos</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700/50 pt-8 text-center text-gray-500 text-xs sm:text-sm">
+                <p>© 2024 VIBE. Validación de demanda - Medellín.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form handling
+        const form1 = document.getElementById('emailForm');
+        const form2 = document.getElementById('ctaForm');
+        const emailInput = document.getElementById('emailInput');
+        const ctaEmail = document.getElementById('ctaEmail');
+        const successMsg = document.getElementById('successMsg');
+        const ctaSuccessMsg = document.getElementById('ctaSuccessMsg');
+
+        function handleSubmit(e, input, msg) {
+            e.preventDefault();
+            const email = input.value;
+            
+            // Log to console
+            console.log('📧 Email capturado:', email);
+            console.log('⏰ Timestamp:', new Date().toISOString());
+            console.log('---');
+            
+            // Show success message
+            msg.classList.remove('hidden');
+            input.value = '';
+            
+            // Hide after 3 seconds
+            setTimeout(() => {
+                msg.classList.add('hidden');
+            }, 3000);
+        }
+
+        form1.addEventListener('submit', (e) => handleSubmit(e, emailInput, successMsg));
+        form2.addEventListener('submit', (e) => handleSubmit(e, ctaEmail, ctaSuccessMsg));
+    </script>
+</body>
+</html>
